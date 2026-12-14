@@ -1,6 +1,10 @@
 {
     "rewrites": [
         {
+            "source": "/blog/voynich-manuscript",
+            "destination": "/blog/voynich-manuscript/index.html"
+        },
+        {
             "source": "/(.*)",
             "destination": "/index.html"
         }
