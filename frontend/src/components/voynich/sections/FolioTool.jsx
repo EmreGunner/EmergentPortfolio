@@ -2,6 +2,7 @@ import React from 'react';
 import SectionHeading from '../SectionHeading';
 import DataTable from '../DataTable';
 import { SingleFigure } from '../Figure';
+import FolioPanel from '../exhibits/FolioPanel';
 import { folioRows } from '../data/tables';
 
 const columns = [
@@ -15,27 +16,11 @@ const FolioTool = () => (
 
     <p>
       The matches in Section 6 could not have been found by eye. A single picture has to be compared
-      with thousands of pages held in many libraries. While working on this research I built several tools. The one that made
-      Step 3 practical is a manuscript reader that I call Folio.
+      with thousands of pages held in many libraries. While working on this research I built several
+      tools. The one that made Step 3 practical is a manuscript reader that I call Folio. It
+      downloads digitised manuscripts, reads every page, finds the pictures, and lets a researcher
+      search them by example: show it a detail, and it brings back the pages that look like it.
     </p>
-
-    <h3>What it does</h3>
-    <ol>
-      <li><strong>Downloads.</strong> It collects digitised manuscripts from library collections.</li>
-      <li>
-        <strong>Reads every page.</strong> Text recognition and picture finding run side by side on each
-        page. A layout model separates illustrations, main text, margins, initials and stamps.
-      </li>
-      <li>
-        <strong>Searches by example.</strong> A researcher shows it one detail, and it returns the pages
-        that look like it. Picture search does not depend on the language or the script.
-      </li>
-      <li>
-        <strong>Keeps the evidence.</strong> Every match is saved with its shelfmark, page, exact region
-        and recognised text, so others can check it. Everything runs on one computer, and no document
-        leaves the building.
-      </li>
-    </ol>
 
     <figure className="vx-fig" id="video-1">
       <video
@@ -56,15 +41,17 @@ const FolioTool = () => (
       </figcaption>
     </figure>
 
+    <FolioPanel />
+
     <h3>A test on a 915-page Bible</h3>
     <p>
       A conference talk showed one picture from a 915-page Bible made in Alsace around 1460. Folio
-      downloaded the whole book and searched it with that picture. It ranked the right page, f. 333v,
-      fourth of 915. That page is now the evidence in Exhibit C (Figure 5).
+      downloaded the whole book and searched it with the Voynich dove. It ranked the right page,
+      f. 333v, fourth of 915. That page is now the evidence in Exhibit C (Figure 8).
     </p>
 
     <SingleFigure
-      number={6}
+      number={11}
       src="/images/voynich/img-13.jpg"
       alt="Four candidate pages from the Lauber Bible; the fourth, f. 333v with the Annunciation, is outlined in gold"
       caption="The first four pages that Folio returned from the 915-page Lauber Bible. The fourth, f. 333v, shows the Annunciation and is outlined in gold."
@@ -73,18 +60,19 @@ const FolioTool = () => (
     <h3>One desk for a whole collection</h3>
     <p>
       A researcher can turn the pages, replay how each page was read, and open any match beside the
-      Voynich detail it resembles. Notes and saved references stay with the page.
+      Voynich detail it resembles. Notes and saved references stay with the page. Everything runs on
+      one computer: no document leaves the building.
     </p>
 
     <SingleFigure
-      number={7}
+      number={12}
       src="/images/voynich/img-14.jpg"
       alt="Folio interface: a manuscript page with a painted bath detected, the evidence inspector and the matching Voynich detail"
       caption="The Folio workspace: a manuscript page with a painted bath detected, the evidence panel, and the matching Voynich detail."
     />
 
     <DataTable
-      number={8}
+      number={9}
       title="Folio in numbers."
       columns={columns}
       rows={folioRows}

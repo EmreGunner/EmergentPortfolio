@@ -3,6 +3,7 @@ import Navigation from '../Navigation';
 import Footer from '../Footer';
 import Toc from './Toc';
 import StepStrip from './StepStrip';
+import KeyNumbers from './exhibits/KeyNumbers';
 import WhatItIs from './sections/WhatItIs';
 import History from './sections/History';
 import EarlierResearch from './sections/EarlierResearch';
@@ -70,10 +71,12 @@ const VoynichPost = () => {
             <div className="vx-meta">
               <span><strong>By</strong> Emre Guner</span>
               <span><strong>Published</strong> 14 December 2026</span>
-              <span><strong>Reading time</strong> About 15 minutes</span>
+              <span><strong>Reading time</strong> About 20 minutes, with 10 interactive charts</span>
               <span><strong>Status</strong> Research note, not peer reviewed</span>
             </div>
           </header>
+
+          <KeyNumbers />
 
           <div className="grid lg:grid-cols-[210px_minmax(0,1fr)] gap-x-14 gap-y-8">
             <aside>
