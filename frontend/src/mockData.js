@@ -155,6 +155,13 @@ export const meetupGroups = [
 
 export const blogPosts = [
   {
+    id: 4,
+    label: "Research",
+    title: "The Voynich Manuscript: a progress report on reading a book no one can read",
+    excerpt: "What the manuscript is, what earlier researchers tried, and what five of seven steps toward reading it have established so far.",
+    url: "/blog/voynich-manuscript"
+  },
+  {
     id: 1,
     label: "Case Study",
     title: "How a WhatsApp AI Agent Saved 50+ Hours Per Week",

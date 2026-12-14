@@ -32,10 +32,10 @@ const Navigation = () => {
   };
 
   const navItems = [
-    { label: 'About', href: '#about' },
-    { label: 'Resources', href: '#resources' },
-    { label: 'Events', href: '#events' },
-    { label: 'Blog', href: '#blog' },
+    { label: 'About', href: '/#about' },
+    { label: 'Resources', href: '/#resources' },
+    { label: 'Events', href: '/#events' },
+    { label: 'Blog', href: '/#blog' },
   ];
 
   return (

@@ -7,6 +7,7 @@ const labelStyles = {
   'Case Study': 'bg-emerald-500/10 text-emerald-600',
   'Guide': 'bg-blue-500/10 text-blue-600',
   'Insights': 'bg-purple-500/10 text-purple-600',
+  'Research': 'bg-amber-500/10 text-amber-700',
 };
 
 const Blog = () => {
@@ -29,7 +30,7 @@ const Blog = () => {
           <p className="text-[#888] text-lg">AI automation insights, case studies, and blueprints</p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-5">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
           {blogPosts.map((post, index) => (
             <motion.a
               key={post.id}

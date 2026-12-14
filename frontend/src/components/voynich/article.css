@@ -1,0 +1,360 @@
+/* Typography and data layout for the Voynich research note.
+   Scoped under .vx so nothing leaks into the rest of the site. */
+
+.vx {
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  color: #1b1b1b;
+  -webkit-font-smoothing: antialiased;
+}
+
+.vx .sans {
+  font-family: 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ---------- Header ---------- */
+.vx-kicker {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+  margin: 0 0 1rem;
+}
+
+.vx h1 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  font-size: clamp(2rem, 4.6vw, 3.1rem);
+  margin: 0 0 1.25rem;
+  max-width: 48rem;
+}
+
+.vx-standfirst {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: #3b3b3b;
+  max-width: 44rem;
+  margin: 0 0 1.5rem;
+}
+
+.vx-meta {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #666;
+  border-top: 1px solid #1b1b1b;
+  border-bottom: 1px solid #d8d4c8;
+  padding: 0.75rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.5rem;
+}
+
+.vx-meta strong { color: #1b1b1b; font-weight: 600; }
+
+.vx-crumbs {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.8rem;
+  color: #777;
+  margin-bottom: 2rem;
+}
+
+.vx-crumbs a { color: #555; text-decoration: none; }
+.vx-crumbs a:hover { text-decoration: underline; }
+
+/* ---------- Contents ---------- */
+.vx-toc {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.85rem;
+  border: 1px solid #d8d4c8;
+  background: #faf8f2;
+  padding: 1rem 1.1rem;
+}
+
+.vx-toc h2 {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b6b6b;
+  margin: 0 0 0.6rem;
+  font-weight: 600;
+}
+
+.vx-toc ol { list-style: none; margin: 0; padding: 0; }
+.vx-toc li { margin: 0; }
+
+.vx-toc a {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.3rem 0 0.3rem 0.6rem;
+  border-left: 2px solid transparent;
+  color: #444;
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.vx-toc a:hover { color: #000; }
+.vx-toc a.active { border-left-color: #1b1b1b; color: #000; font-weight: 600; }
+.vx-toc .n { color: #999; min-width: 1.1rem; font-variant-numeric: tabular-nums; }
+
+@media (min-width: 1024px) {
+  .vx-toc { position: sticky; top: 7rem; border: 0; background: transparent; padding: 0; }
+}
+
+/* ---------- Prose ---------- */
+.vx-prose { min-width: 0; }
+
+.vx-prose h2 {
+  font-size: 1.85rem;
+  line-height: 1.2;
+  font-weight: 700;
+  margin: 3.5rem 0 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid #1b1b1b;
+  scroll-margin-top: 7rem;
+}
+
+.vx-prose section:first-of-type h2 { margin-top: 0; }
+
+.vx-prose h2 .num {
+  display: block;
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #777;
+  margin-bottom: 0.45rem;
+}
+
+.vx-prose h3 {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 2.25rem 0 0.6rem;
+}
+
+.vx-prose p,
+.vx-prose li {
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+.vx-prose p { margin: 0 0 1.2rem; max-width: 40rem; }
+.vx-prose ul { list-style: disc; padding-left: 1.4rem; margin: 0 0 1.2rem; max-width: 40rem; }
+.vx-prose ol { list-style: decimal; padding-left: 1.5rem; margin: 0 0 1.2rem; max-width: 40rem; }
+.vx-prose li { margin: 0 0 0.45rem; }
+.vx-prose a { color: #1d4f91; text-decoration: underline; text-underline-offset: 2px; }
+.vx-prose a:hover { color: #0d2f5c; }
+.vx-prose em { font-style: italic; }
+
+/* ---------- Summary box ---------- */
+.vx-brief {
+  border: 1px solid #1b1b1b;
+  background: #faf8f2;
+  padding: 1.4rem 1.6rem 1.2rem;
+  margin: 0 0 2.5rem;
+}
+
+.vx-brief h2 {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #555;
+  margin: 0 0 0.8rem !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+
+.vx-brief ul { margin-bottom: 0.4rem; }
+.vx-brief li { font-size: 1.05rem; }
+
+/* ---------- Tables ---------- */
+.vx-tablewrap { margin: 1.75rem 0 2rem; overflow-x: auto; }
+
+.vx-prose p.vx-tablecap {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #333;
+  margin: 0 0 0.5rem;
+  line-height: 1.4;
+  max-width: none;
+}
+
+.vx-tablecap strong { font-weight: 700; }
+
+.vx-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid #1b1b1b;
+  border-bottom: 1px solid #1b1b1b;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.vx-table th {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #555;
+  text-align: left;
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid #1b1b1b;
+  white-space: nowrap;
+}
+
+.vx-table td {
+  padding: 0.65rem 0.75rem;
+  vertical-align: top;
+  border-top: 1px solid #e4e0d4;
+}
+
+.vx-table tbody tr:first-child td { border-top: 0; }
+.vx-table td.lead { font-weight: 600; }
+.vx-table td.nowrap { white-space: nowrap; }
+.vx-table td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.vx-prose p.vx-tablenote {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.78rem;
+  color: #666;
+  margin: 0.5rem 0 0;
+  line-height: 1.5;
+  max-width: none;
+}
+
+.vx-status {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.vx-status i {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  display: inline-block;
+  background: #3f8a63;
+}
+
+.vx-status.partial i { background: linear-gradient(90deg, #3f8a63 50%, #cfc8b6 50%); }
+.vx-status.next i { background: #fff; border: 1.5px dashed #777; }
+
+/* ---------- Step strip ---------- */
+.vx-strip { margin: 0 0 0.5rem; }
+
+.vx-strip ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  max-width: 34rem;
+}
+
+.vx-strip li {
+  margin: 0;
+  height: 2.1rem;
+  display: grid;
+  place-items: center;
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #3f8a63;
+}
+
+.vx-strip li.partial { background: linear-gradient(90deg, #3f8a63 50%, #d8d2c1 50%); color: #1b1b1b; }
+.vx-strip li.next { background: #fff; color: #666; border: 1.5px dashed #888; }
+
+.vx-strip p {
+  font-family: 'Inter', -apple-system, Arial, sans-serif !important;
+  font-size: 0.78rem !important;
+  color: #666;
+  margin: 0.45rem 0 0 !important;
+}
+
+/* ---------- Figures ---------- */
+.vx-fig { margin: 2rem 0 2.25rem; }
+
+.vx-fig-row { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.vx-fig-item { flex: 1 1 0; min-width: 140px; margin: 0; }
+
+.vx-fig-item img,
+.vx-fig img.single {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  background: #f4efe3;
+  border: 1px solid #d8d4c8;
+  display: block;
+}
+
+.vx-fig-item img.vy { border: 2px solid #3466b0; }
+
+.vx-fig img.single.tall { max-height: 640px; max-width: 26rem; }
+
+.vx-prose p.vx-subcap {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.74rem;
+  color: #555;
+  line-height: 1.35;
+  margin: 0.4rem 0 0;
+}
+
+.vx-cap {
+  font-family: 'Inter', -apple-system, Arial, sans-serif;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #333;
+  margin: 0.8rem 0 0;
+  max-width: 44rem;
+}
+
+.vx-cap strong { font-weight: 700; }
+
+.vx-video { width: 100%; height: auto; background: #0f1522; display: block; border: 1px solid #d8d4c8; }
+
+/* ---------- Misc ---------- */
+.vx-evidence-note {
+  border-left: 3px solid #3466b0;
+  padding: 0.2rem 0 0.2rem 1rem;
+  margin: 0 0 1.5rem;
+  max-width: 40rem;
+}
+
+.vx-evidence-note p { margin: 0; font-size: 1rem; }
+
+.vx-dl { margin: 0 0 1.5rem; max-width: 40rem; }
+.vx-dl dt { font-weight: 700; margin-top: 0.8rem; }
+.vx-dl dd { margin: 0.1rem 0 0; font-size: 1.05rem; line-height: 1.6; }
+
+.vx-refs { font-size: 0.95rem; line-height: 1.6; padding-left: 1.4rem; }
+.vx-refs li { font-size: 0.95rem !important; line-height: 1.6 !important; margin-bottom: 0.55rem; }
+
+.vx-contact {
+  border: 1px solid #1b1b1b;
+  padding: 1.25rem 1.5rem;
+  max-width: 40rem;
+  background: #faf8f2;
+}
+
+.vx-contact p { margin: 0 0 0.4rem; }
+.vx-contact p:last-child { margin: 0; }
+.vx-contact a { font-weight: 600; }
+
+@media (max-width: 640px) {
+  .vx-prose h2 { font-size: 1.6rem; }
+  .vx-prose p, .vx-prose li { font-size: 1.05rem; }
+  .vx-fig-item { min-width: 100px; }
+}

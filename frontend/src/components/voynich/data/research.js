@@ -1,0 +1,73 @@
+/** Earlier research on the manuscript (Table 3). */
+export const researchRows = [
+  {
+    id: 'voynich-1912',
+    year: '1912–1920s',
+    who: 'Wilfrid Voynich',
+    did: 'Sent photographs to scholars and proposed that the 13th-century friar Roger Bacon wrote the book.',
+    outcome: 'Dropped. Bacon died around 1292, more than a century before the parchment was made.',
+  },
+  {
+    id: 'newbold',
+    year: '1921',
+    who: 'William Newbold, University of Pennsylvania',
+    did: 'Claimed that tiny marks inside the pen strokes were a shorthand that revealed texts by Roger Bacon.',
+    outcome: 'Refuted in 1931 by John Manly of the University of Chicago, with help from William and Elizebeth Friedman.',
+  },
+  {
+    id: 'friedman',
+    year: '1944–1946',
+    who: 'William Friedman and the First Study Group, US Army',
+    did: 'Friedman led the US Army office that broke Japan’s “Purple” cipher machine. He gathered colleagues to transcribe the text so that it could be counted and analysed.',
+    outcome: 'Transcriptions of the whole text. No reading.',
+  },
+  {
+    id: 'tiltman',
+    year: '1951',
+    who: 'John Tiltman',
+    did: 'A leading British codebreaker of the Second World War. Sent Friedman an interim report on the manuscript.',
+    outcome: 'Observations on the structure of the text. No reading.',
+  },
+  {
+    id: 'currier',
+    year: '1970s',
+    who: 'Prescott Currier',
+    did: 'Found that the text falls into two statistically different kinds, now called Language A and Language B, written by several hands.',
+    outcome: 'A lasting description of the text. No reading.',
+  },
+  {
+    id: 'rugg',
+    year: '2004',
+    who: 'Gordon Rugg, Keele University',
+    did: 'Showed that text with similar statistical features can be produced with a table and a cut-out card (a grille).',
+    outcome: 'Suggests the text could be meaningless. Other researchers disagree; the question stays open.',
+  },
+  {
+    id: 'hodgins',
+    year: '2009',
+    who: 'Greg Hodgins and colleagues, University of Arizona',
+    did: 'Radiocarbon dated four samples of the parchment.',
+    outcome: '1404–1438. This ended the debate about the book’s century.',
+  },
+  {
+    id: 'montemurro',
+    year: '2013',
+    who: 'Marcelo Montemurro and Damián Zanette',
+    did: 'Showed that the words are spread through the text in the way keywords are in real languages.',
+    outcome: 'Argues against random nonsense. Later work shows that some nonsense can imitate part of this pattern.',
+  },
+  {
+    id: 'bax',
+    year: '2014',
+    who: 'Stephen Bax, University of Bedfordshire',
+    did: 'Proposed readings for about ten words, mostly names of plants and stars.',
+    outcome: 'Not generally accepted.',
+  },
+  {
+    id: 'cheshire',
+    year: '2019',
+    who: 'Gerard Cheshire, University of Bristol',
+    did: 'Claimed the text was written in a proto-Romance language.',
+    outcome: 'Criticised by specialists. Not accepted.',
+  },
+];
